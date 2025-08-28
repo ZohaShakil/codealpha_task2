@@ -1,0 +1,8 @@
+com\mycompany\stocktradingapp\User.class
+com\mycompany\stocktradingapp\Portfolio.class
+com\mycompany\stocktradingapp\Transaction$Type.class
+com\mycompany\stocktradingapp\Market.class
+com\mycompany\stocktradingapp\Transaction.class
+com\mycompany\stocktradingapp\StockTradingApp.class
+com\mycompany\stocktradingapp\Holding.class
+com\mycompany\stocktradingapp\Stock.class
